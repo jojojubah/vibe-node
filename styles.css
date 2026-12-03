@@ -2527,14 +2527,29 @@ button {
 }
 
 .app-feature-more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 10px 20px;
+  border: 1px solid color-mix(in srgb, var(--accent-soft) 40%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent-soft) 8%, transparent);
   color: var(--accent-soft);
-  font-size: 15px;
-  font-weight: 600;
+  font: 600 14px/1.4 "Sora", system-ui, sans-serif;
   text-decoration: none;
 }
 
 .app-feature-more:hover {
+  border-color: var(--accent-soft);
+  background: color-mix(in srgb, var(--accent-soft) 16%, transparent);
   color: var(--text);
+}
+
+.app-feature-more:focus-visible {
+  outline: 2px solid var(--accent-soft);
+  outline-offset: 4px;
 }
 
 @media (max-width: 880px) {

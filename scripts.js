@@ -688,13 +688,32 @@ const initRouletteFilm = () => {
 
   const video = player.querySelector("video");
   const playButton = player.querySelector(".roulette-film-play");
+  const videoLabel = video.getAttribute("aria-label");
   video.controls = false;
   playButton.hidden = false;
   playButton.addEventListener("click", (event) => {
-    video.controls = true;
+    const interactions = new AbortController();
+    const options = { signal: interactions.signal };
+    const showControls = () => {
+      video.controls = true;
+      video.removeAttribute("tabindex");
+      video.setAttribute("aria-label", videoLabel);
+      interactions.abort();
+    };
+
+    video.tabIndex = 0;
+    video.setAttribute("aria-label", `${videoLabel}. Press Enter to show playback controls.`);
+    video.addEventListener("pointermove", showControls, options);
+    video.addEventListener("click", showControls, options);
+    video.addEventListener("pause", showControls, options);
+    video.addEventListener("keydown", (keyEvent) => {
+      if (keyEvent.key !== "Enter" && keyEvent.key !== " ") return;
+      keyEvent.preventDefault();
+      showControls();
+    }, options);
+    if (event.detail === 0) video.focus({ preventScroll: true });
     playButton.hidden = true;
-    if (event.detail === 0) video.focus();
-    video.play().catch(() => video.focus());
+    video.play().catch(showControls);
   }, { once: true });
 };
 
