@@ -2205,6 +2205,64 @@ button {
   user-select: none;
 }
 
+.roulette-film {
+  width: 100%;
+  margin: 0;
+  text-align: center;
+}
+
+.roulette-film-player {
+  position: relative;
+}
+
+.roulette-film video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 128 / 27;
+  border-radius: var(--radius-md);
+  background: #102e1a;
+}
+
+.roulette-film-play:not([hidden]) {
+  position: absolute;
+  inset-inline-start: clamp(12px, 4%, 44px);
+  top: 50%;
+  display: grid;
+  width: clamp(44px, 6vw, 64px);
+  aspect-ratio: 1;
+  place-items: center;
+  padding: 0;
+  transform: translateY(-50%);
+  border: 1px solid #fff8;
+  border-radius: 50%;
+  background: #111e17;
+  color: #fff;
+  cursor: pointer;
+}
+
+.roulette-film-play::before {
+  content: "";
+  width: 0.8rem;
+  height: 1rem;
+  margin-inline-start: 2px;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+.roulette-film-play:hover,
+.roulette-film-play:focus-visible {
+  border-color: var(--accent-soft);
+  color: var(--accent-soft);
+}
+
+.roulette-film figcaption {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
 .device-ipad-landscape {
   position: relative;
   width: min(620px, 100%);

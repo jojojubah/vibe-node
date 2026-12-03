@@ -682,6 +682,22 @@ const initCookieConsent = () => {
   }
 };
 
+const initRouletteFilm = () => {
+  const player = document.querySelector(".roulette-film-player");
+  if (!player) return;
+
+  const video = player.querySelector("video");
+  const playButton = player.querySelector(".roulette-film-play");
+  video.controls = false;
+  playButton.hidden = false;
+  playButton.addEventListener("click", (event) => {
+    video.controls = true;
+    playButton.hidden = true;
+    if (event.detail === 0) video.focus();
+    video.play().catch(() => video.focus());
+  }, { once: true });
+};
+
 initGoogleAnalytics();
 initCookieConsent();
 initClientTypeFields();
@@ -691,3 +707,4 @@ initScrollGradientRims();
 initLiquidGlassCardRotators();
 initViewportAnimations();
 initCapabilityMarquee();
+initRouletteFilm();
