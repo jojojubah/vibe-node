@@ -2123,15 +2123,6 @@ button {
   border-top: 1px solid rgba(255, 255, 255, 0.14);
 }
 
-/* Shown under the App Store badge until the app is live. Delete it (and this rule) at launch. */
-.app-feature-soon {
-  margin: -6px 0 0;
-  color: var(--accent-soft);
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-}
-
 /* App icon above each product name (Learn Liquid Glass, Roulette Play, Dotz & Boxz). */
 .app-feature-icon {
   width: 96px;

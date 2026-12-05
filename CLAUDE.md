@@ -57,8 +57,8 @@ Typeface: Sora, self-hosted variable woff2 in `assets/fonts/sora/` with its OFL 
 - **Dotz & Boxz** (App Store id `6828686411`, source `~/Documents/Dotz&Boxz`): dots and boxes with real ropes, iPhone and
   iPad, iOS 26+, free with an optional £1.99 Animal Friends Pack, rated 4+, English only. First version 1.2026.1: build 1
   (submitted 30 Oct 2026) was rejected 11 Nov under 2.1(b) (the IAP sandbox said "Item Unavailable"); build 2 was
-  resubmitted 11 Nov and is Waiting for Review. Until it's live, its home section and app page show "Coming soon to the App Store" (`.app-feature-soon`)
-  under the badge: remove those lines and that CSS rule at launch. Pink accent `#ff9fd0` (`.app-feature-dotz`,
+  resubmitted 11 Nov. The app is live, verified on the UK App Store on 5 Dec 2026. Its home section and app page link to
+  the live listing using the standard App Store badge. Pink accent `#ff9fd0` (`.app-feature-dotz`,
   `.app-page-dotz`, `.press-app-dotz`). Site shots are portrait 560×1216 JPEGs in `assets/dotz-boxz/` inside the Learn
   Liquid Glass iPhone 17 Pro Max bezel, made from the app repo's `AppStoreScreenshots/Sources-iPhone17ProMax/`; the press
   ZIP is the 7 App Store iPhone shots as JPEGs. Privacy, support, terms, legal and about pages cover it (iCloud key-value
