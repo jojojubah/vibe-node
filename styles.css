@@ -2755,3 +2755,61 @@ button {
     margin-top: 54px;
   }
 }
+
+/* Learn Liquid Glass MacBook and iPhone Duo shots, straight on the page. Both are baked into
+   WebP behind Apple's unmodified bezels (MacBook Pro M5 14" Space Black, iPhone Duo Night Sky).
+   The MacBook screen is a 3024x1964 macOS desktop: wallpaper, the app's own menu bar and the
+   app window captured with screencapture -l. */
+.llg-macbook,
+.llg-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.llg-shot {
+  width: 100%;
+}
+
+/* Closed and open Duo at the same scale: the open image is twice as wide. */
+.llg-shot-duo {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: end;
+  gap: clamp(10px, 2vw, 22px);
+}
+
+/* Small speech-bubble note above a shot, pointing down at it. */
+.llg-shot-callout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.llg-callout {
+  position: relative;
+  margin: 0 0 16px;
+  padding: 8px 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface-3);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+}
+
+.llg-callout::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  width: 10px;
+  height: 10px;
+  background: var(--surface-3);
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  border-bottom-right-radius: 2px;
+  transform: translateX(-50%) rotate(45deg);
+}

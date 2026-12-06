@@ -47,7 +47,7 @@ Typeface: Sora, self-hosted variable woff2 in `assets/fonts/sora/` with its OFL 
 - **Plain HTML/CSS/JS only.** No framework, no bundler, no npm. Keep it that way.
 - Absolute root paths for assets and pages: `/styles.css`, `/assets/...`, `/privacy/`.
 - **Cache-busting:** `styles.css` and `scripts.js` are linked with `?v=YYYYMMDD<letter>`
-  (currently `styles.css?v=20261030a`, `scripts.js?v=20260923d`). When you edit either file, bump the query string in **every**
+  (currently `styles.css?v=20261206a`, `scripts.js?v=20260923d`). When you edit either file, bump the query string in **every**
   HTML file that references it, or returning visitors get stale CSS.
 - Each app has its own page (`/learn-liquid-glass/`, `/roulette-play/`, `/dotz-boxz/`) and the nav/footer link there. The home
   page keeps its showcase sections with ids `#learn-liquid-glass`, `#vroulette`, `#dotz-boxz`, `#contact` so old links still work.
@@ -90,6 +90,24 @@ Typeface: Sora, self-hosted variable woff2 in `assets/fonts/sora/` with its OFL 
   subscription, no ads, optional tips" — never "no in-app purchases" — and privacy/terms mention the tips.
   Facts to keep in step: price/tips (JSON-LD `offers` on the home page and app page, FAQ incl. its JSON-LD, facts list,
   meta description, press kit card), `softwareVersion` in `learn-liquid-glass/index.html`, `llms.txt`.
+- **Learn Liquid Glass on the home page (since 6 Dec 2026) is Mac-first, no iPhone screenshots.** Every shot sits in an
+  official Apple bezel, used unmodified and baked into a WebP (works on Android/any browser), straight on the page with
+  no card or panel behind it (the user doesn't want one):
+  - Hero `macbook-appearance.webp` (2400×1579) and "Copy the code" row `macbook-menu-glass.webp` (1600×1053), both
+    `?v=20261206b`: MacBook Pro M5 14" Space Black (`~/Downloads/Bezel-MacBook-Pro-M5.dmg`, screen opening 3024×1964 at
+    418,288, notch 376×64). The screen is a composed macOS desktop: wallpaper `~/Downloads/Gold-Gate-wallpaper-dark.jpg`
+    (NOT the untracked `wallpaper.jpg`, which is the user's personal photo), the real menu bar left side only (Apple menu +
+    the app's menus, white glyphs lifted off a `screencapture -R` strip; never the right side with the user's status
+    icons) and the Debug app window from `screencapture -l <id>` (real shadow).
+    Why: the user's display is a 16:9 Samsung 5K, so a plain screenshot never fits a MacBook screen; the old
+    `mac-lessons.png` in `macbook-pro-m5.png` looked wrong because a small window sat on a grey box inside the screen.
+    Window sizing: macOS blocks scripted resizing (no Accessibility), so it was done by dragging window edges with
+    computer use (Window > Move & Resize > Top, then drag) to ~1440–1480 × 880 pt.
+  - "Ask, and stay private" row `duo-open-liquid-ai.webp` (with a "Now on iPhone Duo" `.llg-callout` speech bubble above)
+    and the "Every screen" row `duo-closed-dashboard.webp` + `duo-open-dashboard.webp` (the user's favourite part: keep it
+    as is): iPhone Duo Night Sky bezels (`~/Downloads/Bezel-iPhone-Duo.dmg`), from the app repo's
+    `iPhone Duo App Store Screenshots/Sources/{Inner,Outer}`.
+  - The iPad row is unchanged. The LLG app page still uses the older images below; line it up with the home page next.
 - Learn Liquid Glass site screenshots (in `assets/learn-liquid-glass/`) are raw app captures shown inside the site's
   own bezels, used on `index.html`, `learn-liquid-glass/index.html` (also JSON-LD `screenshot`) and as press downloads:
   `mac-lessons.png` (2292×1532, in `macbook-pro-m5.png`), `ipad-dashboard.png` (2064×2752 portrait, in
