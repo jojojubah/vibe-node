@@ -1661,9 +1661,11 @@ button {
   appearance: none;
   border: 0;
   background: transparent;
-  color: inherit;
+  /* Blue so "Reject optional cookies" is as easy to spot as the accept button. */
+  color: var(--accent);
   padding: 0;
   font: inherit;
+  font-weight: 600;
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
@@ -1671,7 +1673,7 @@ button {
 }
 
 .cookie-inline-action:hover {
-  color: var(--text);
+  color: var(--accent-soft);
 }
 
 .cookie-inline-action:focus-visible {
