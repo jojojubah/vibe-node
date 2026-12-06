@@ -2521,14 +2521,17 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
-  min-height: 46px;
-  padding: 10px 20px;
+  gap: 8px;
+  /* Same size as the site's solid-blue buttons (.home-link-inline); outlined as the secondary style. */
+  min-height: 38px;
+  padding: 8px 16px;
   border: 1px solid color-mix(in srgb, var(--accent-soft) 40%, transparent);
   border-radius: 999px;
   background: color-mix(in srgb, var(--accent-soft) 8%, transparent);
   color: var(--accent-soft);
-  font: 600 14px/1.4 "Sora", system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.35px;
   text-decoration: none;
 }
 
@@ -2798,6 +2801,19 @@ button {
   font-weight: 600;
   line-height: 1.2;
   letter-spacing: 0.01em;
+  animation: llg-callout-float 3.2s ease-in-out infinite;
+}
+
+/* A gentle bob, as if the note is pointing at the phone. Off for reduced motion. */
+@keyframes llg-callout-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .llg-callout {
+    animation: none;
+  }
 }
 
 .llg-callout::after {

@@ -47,7 +47,7 @@ Typeface: Sora, self-hosted variable woff2 in `assets/fonts/sora/` with its OFL 
 - **Plain HTML/CSS/JS only.** No framework, no bundler, no npm. Keep it that way.
 - Absolute root paths for assets and pages: `/styles.css`, `/assets/...`, `/privacy/`.
 - **Cache-busting:** `styles.css` and `scripts.js` are linked with `?v=YYYYMMDD<letter>`
-  (currently `styles.css?v=20261206a`, `scripts.js?v=20260923d`). When you edit either file, bump the query string in **every**
+  (currently `styles.css?v=20261206c`, `scripts.js?v=20260923d`). When you edit either file, bump the query string in **every**
   HTML file that references it, or returning visitors get stale CSS.
 - Each app has its own page (`/learn-liquid-glass/`, `/roulette-play/`, `/dotz-boxz/`) and the nav/footer link there. The home
   page keeps its showcase sections with ids `#learn-liquid-glass`, `#vroulette`, `#dotz-boxz`, `#contact` so old links still work.
@@ -107,7 +107,8 @@ Typeface: Sora, self-hosted variable woff2 in `assets/fonts/sora/` with its OFL 
     and the "Every screen" row `duo-closed-dashboard.webp` + `duo-open-dashboard.webp` (the user's favourite part: keep it
     as is): iPhone Duo Night Sky bezels (`~/Downloads/Bezel-iPhone-Duo.dmg`), from the app repo's
     `iPhone Duo App Store Screenshots/Sources/{Inner,Outer}`.
-  - The iPad row is unchanged. The LLG app page still uses the older images below; line it up with the home page next.
+  - The iPad row is unchanged. The LLG app page mirrors these rows. The "Explore …" buttons match the blue buttons' size
+    (38px, 13px) but stay outlined as the secondary style (user's choice, 6 Dec 2026).
 - Learn Liquid Glass site screenshots (in `assets/learn-liquid-glass/`) are raw app captures shown inside the site's
   own bezels, used on `index.html`, `learn-liquid-glass/index.html` (also JSON-LD `screenshot`) and as press downloads:
   `mac-lessons.png` (2292×1532, in `macbook-pro-m5.png`), `ipad-dashboard.png` (2064×2752 portrait, in
