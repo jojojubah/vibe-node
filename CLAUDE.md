@@ -78,16 +78,18 @@ Typeface: Sora, self-hosted variable woff2 in `assets/fonts/sora/` with its OFL 
   The product page shows an on-demand web export of the Heritage strip below the screenshot rows, with a generic phone
   bezel composited around the gameplay.
 - **Learn Liquid Glass** (App Store id `6768110722`, bundle `com.vibenode.learn-liquid-glass`). **Free since
-  1.2026.2** (live 12 Oct 2026; checked 17 Oct via `itunes.apple.com/lookup?id=6768110722&country=gb`). Category is
-  still Education on the public listing; the app repo plans a switch to Developer Tools in App Store Connect, so only
-  change "Education" on the site once the listing shows it. 1.2026.3 (iOS build 12, Mac build 11) is prepared locally,
-  not yet uploaded: new Unsplash photography behind many more lesson examples (Morphing Transitions, Animations, Touch,
-  Pencil Hover, Gestures, State Machines, AppKit…), share-an-example-page flow, rating prompt only after 8 completed
-  lessons. Release copy: the app repo's `Documentation/APP_STORE_RELEASE_<version>.md`. The marketing line stays
-  "50+ guided lessons, 200+ working examples", no account, no tracking, works offline, iOS/iPadOS/macOS 26+.
-  Facts to keep in step on the site: price (JSON-LD `offers` on the home page and app page, FAQ, facts list, meta
-  description, press kit card), `softwareVersion` in `learn-liquid-glass/index.html` (bump to 1.2026.3 once that version
-  is live), `llms.txt`. The site says Free (no subscription, no in-app purchases, no ads) since 17 Oct 2026.
+  1.2026.2** (12 Oct 2026). **Public version 1.2026.5** (live 16 Nov 2026; checked 6 Dec via
+  `itunes.apple.com/lookup?id=6768110722&country=gb`): 1.2026.3 new lesson photography, share-an-example, rating prompt
+  after 8 lessons; 1.2026.4 an optional **tip jar** (Settings → Support the App: three consumable tips, £1.99 "Buy Us a
+  Coffee", £2.99 "Support Development", £4.99 "You're a Legend", unlock nothing); 1.2026.5 an Explore feed with
+  pull-to-refresh and Home Screen quick actions. Release copy: the app repo's
+  `Documentation/APP_STORE_RELEASE_<version>.md`; tip details `Documentation/TIP_JAR_IAP_SETUP.md`. Category is still
+  Education on the public listing; the app repo planned a switch to Developer Tools, so only change "Education" on the
+  site once the listing shows it. The marketing line stays "50+ guided lessons, 200+ working examples", no account, no
+  tracking, works offline, iOS/iPadOS/macOS 26+. Since 6 Dec 2026 the site says "Free, everything included, no
+  subscription, no ads, optional tips" — never "no in-app purchases" — and privacy/terms mention the tips.
+  Facts to keep in step: price/tips (JSON-LD `offers` on the home page and app page, FAQ incl. its JSON-LD, facts list,
+  meta description, press kit card), `softwareVersion` in `learn-liquid-glass/index.html`, `llms.txt`.
 - Learn Liquid Glass site screenshots (in `assets/learn-liquid-glass/`) are raw app captures shown inside the site's
   own bezels, used on `index.html`, `learn-liquid-glass/index.html` (also JSON-LD `screenshot`) and as press downloads:
   `mac-lessons.png` (2292×1532, in `macbook-pro-m5.png`), `ipad-dashboard.png` (2064×2752 portrait, in
