@@ -74,7 +74,7 @@ Typeface: Sora, self-hosted variable woff2 in `assets/fonts/sora/` with its OFL 
   (Heritage release captures `table`, `win`, `theme`). Updated assets carry `?v=YYYYMMDD<letter>` (currently
   `20261203a`) on the home, product and press pages. The result composition uses a transparent Heritage chip stack
   behind the Apple device image. The press ZIP holds the eight English (UK) iPhone portrait exports from
-  1.2026.11. JSON-LD `softwareVersion` tracks the publicly live App Store version, verified as 1.2026.11 on 3 Dec 2026.
+  1.2026.11. JSON-LD `softwareVersion` tracks the publicly live App Store version, verified as 1.2026.12 (larger rack chips, table and Profile polish; live 5 Dec) on 6 Dec 2026.
   The product page shows an on-demand web export of the Heritage strip below the screenshot rows, with a generic phone
   bezel composited around the gameplay.
 - **Learn Liquid Glass** (App Store id `6768110722`, bundle `com.vibenode.learn-liquid-glass`). **Free since
