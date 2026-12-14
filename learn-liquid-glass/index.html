@@ -28,7 +28,7 @@
     <meta name="twitter:image" content="https://vibenode.co.uk/assets/brand/vibenode-og-1200x630.jpg" />
     <meta name="theme-color" content="#02050f" />
     <meta name="apple-itunes-app" content="app-id=6768110722" />
-    <link rel="stylesheet" href="/styles.css?v=20261214e" />
+    <link rel="stylesheet" href="/styles.css?v=20261214f" />
     <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg" />
     <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" />
     <script type="application/ld+json">
@@ -156,13 +156,21 @@
           </header>
 
           <figure class="app-page-hero-shot">
-            <img
-              class="llg-macbook"
-              src="/assets/learn-liquid-glass/macbook-appearance.webp?v=20261206b"
-              width="2400"
-              height="1579"
-              alt="Learn Liquid Glass on a MacBook Pro, open at the Glass Appearance Lab lesson with the full lesson sidebar."
-              decoding="async" />
+            <div class="llg-live llg-live-hero">
+              <img
+                class="llg-macbook"
+                src="/assets/learn-liquid-glass/macbook-appearance.webp?v=20261206b"
+                width="2400"
+                height="1579"
+                alt="Learn Liquid Glass on a MacBook Pro, open at the Glass Appearance Lab lesson with the full lesson sidebar."
+                decoding="async" />
+              <video class="llg-loop" autoplay muted loop playsinline preload="metadata" aria-hidden="true"
+                width="1844" height="1092"
+                poster="/assets/learn-liquid-glass/macbook-appearance-loop-poster.jpg?v=20261214b">
+                <source src="/assets/learn-liquid-glass/macbook-appearance-loop.mp4?v=20261214b" type="video/mp4" media="(min-width: 700px)" />
+                <source src="/assets/learn-liquid-glass/macbook-appearance-loop-960.mp4?v=20261214b" type="video/mp4" />
+              </video>
+            </div>
           </figure>
 
           <div class="app-feature-rows">
@@ -217,7 +225,7 @@
                 <p>Every example carries the Swift behind it, formatted and ready to paste into your project &mdash; glass effects, custom shapes, and controls included.</p>
               </div>
               <div class="app-feature-shot">
-                <div class="llg-shot llg-shot-live">
+                <div class="llg-shot">
                   <img
                     src="/assets/learn-liquid-glass/macbook-menu-glass.webp?v=20261206b"
                     width="1600"
@@ -225,11 +233,6 @@
                     alt="The Menu with Glass lesson on a MacBook Pro: a live glass Options menu over a red sunset, with its Swift source beneath."
                     loading="lazy"
                     decoding="async" />
-                  <video class="llg-loop" autoplay muted loop playsinline preload="metadata" aria-hidden="true"
-                    width="1194" height="732"
-                    poster="/assets/learn-liquid-glass/macbook-menu-glass-loop-poster.jpg?v=20261214a">
-                    <source src="/assets/learn-liquid-glass/macbook-menu-glass-loop.mp4?v=20261214a" type="video/mp4" />
-                  </video>
                 </div>
               </div>
             </div>
@@ -401,6 +404,6 @@
         </div>
       </footer>
     </div>
-    <script src="/scripts.js?v=20261214e" defer></script>
+    <script src="/scripts.js?v=20261214f" defer></script>
   </body>
 </html>

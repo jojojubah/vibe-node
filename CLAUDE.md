@@ -114,13 +114,15 @@ Typeface: Sora, self-hosted variable woff2 in `assets/fonts/sora/` with its OFL 
     icons) and the Debug app window from `screencapture -l <id>` (real shadow).
     Why: the user's display is a 16:9 Samsung 5K, so a plain screenshot never fits a MacBook screen; the old
     `mac-lessons.png` in `macbook-pro-m5.png` looked wrong because a small window sat on a grey box inside the screen.
-    Since 14 Dec 2026 the "Copy the code" row is live: `macbook-menu-glass-loop.mp4` (1194×732, ~5 s, H.264, poster
-    `macbook-menu-glass-loop-poster.jpg`) is laid over the picture's app window (`.llg-shot-live .llg-loop`, rect
-    203,174 1194×732 of 1600×1053), showing the Options glass menu opening and closing; the bezel, wallpaper and menu
-    bar stay the still picture's own. Played/paused by `initCustomiseLoops`; hidden for reduced motion (the still
-    shows). Recorded from the live app (theme set to Light in the app's own Settings, then back to Dark) with a
-    ScreenCaptureKit recorder of the app's windows, so the menu (a separate window) is included; window 1468×897 pt.
-    The recording's traffic lights are replaced by the picture's, and its corners are masked to the window radius.
+    Since 14 Dec 2026 the hero is live (home page and LLG page): `macbook-appearance-loop.mp4` (1844×1092, ~12.4 s,
+    `-960.mp4` for narrow screens, poster `macbook-appearance-loop-poster.jpg`) is laid over the picture's app window
+    (`.llg-live-hero .llg-loop`, rect 278,263 1844×1092 of 2400×1579): the Glass Appearance Lab switching Regular →
+    Clear → Regular, Forest backdrop on, tint 25% → ~85% → 25%, Forest off, so it ends exactly on the still. Played and
+    paused by `initCustomiseLoops`; hidden for reduced motion (the still shows). Recorded from the live app (theme set
+    to Light in the app's own Settings, then back to Dark; macOS appearance untouched) with a ScreenCaptureKit recorder
+    of the app's windows, window 1511×895 pt (same bezel scale as the 1600-wide menu picture, 1.22 px/pt); the recording's traffic lights are replaced by the picture's and its
+    corners masked. A "Copy the code" menu loop was tried and dropped (too small on the page; the user agreed the row
+    stays a still and one strong loop at the top is better).
     Window sizing: macOS blocks scripted resizing (no Accessibility), so it was done by dragging window edges with
     computer use (Window > Move & Resize > Top, then drag) to ~1440–1480 × 880 pt.
   - "Ask, and stay private" row `duo-open-liquid-ai.webp` (with a "Now on iPhone Duo" `.llg-callout` speech bubble above)

@@ -682,7 +682,7 @@ const initCookieConsent = () => {
   }
 };
 
-// The Customise showreel (and the Learn Liquid Glass menu loop) loops like a GIF: it plays only while on screen, and stays on its poster frame for
+// The Customise showreel (and the Learn Liquid Glass hero loop) loops like a GIF: it plays only while on screen, and stays on its poster frame for
 // visitors who ask for reduced motion.
 const initCustomiseLoops = () => {
   const videos = document.querySelectorAll("video.customise-loop, video.llg-loop");

@@ -2777,25 +2777,28 @@ button {
   width: 100%;
 }
 
-/* The "Copy the code" MacBook: a looping recording of the app window (the Options glass menu opening and closing)
-   laid exactly over the window in the still picture, so the bezel, wallpaper and menu bar stay the picture's own.
-   Window rect in the 1600×1053 picture: 203,174 1194×732. */
-.llg-shot-live {
+/* Learn Liquid Glass hero: a looping recording of the app window (the Glass Appearance Lab switching Clear, Forest
+   backdrop and tint) laid exactly over the window in the still MacBook picture, so the bezel, wallpaper and menu bar
+   stay the picture's own. Window rect in the 2400×1579 picture: 278,263 1844×1092. */
+.llg-live {
   position: relative;
 }
 
-.llg-shot-live .llg-loop {
+.llg-live .llg-loop {
   position: absolute;
-  left: 12.6875%;
-  top: 16.5242%;
-  width: 74.625%;
-  height: 69.5157%;
   display: block;
   pointer-events: none;
 }
 
+.llg-live-hero .llg-loop {
+  left: 11.5833%;
+  top: 16.6561%;
+  width: 76.8333%;
+  height: 69.1577%;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .llg-shot-live .llg-loop {
+  .llg-live .llg-loop {
     display: none;
   }
 }
