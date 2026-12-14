@@ -73,7 +73,9 @@ Typeface: Sora, self-hosted variable woff2 in `assets/fonts/sora/` with its OFL 
   inside the site's own landscape bezel: `assets/vroulette/iphone-table.jpg`, `iphone-winner-v2.jpg`, `iphone-customise.jpg`
   (Heritage release captures `table`, `win`, `theme`). Updated assets carry `?v=YYYYMMDD<letter>` (currently
   `20261203a`) on the home, product and press pages. The result composition uses a transparent Heritage chip stack
-  behind the Apple device image. The press ZIP holds the eight English (UK) iPhone portrait exports from
+  behind the Apple device image (`chip-stack.png?v=20261214d`, 680×620: the approved curved-wordmark Heritage chips,
+  one value per stack (100, 500, 1K, a short 100 and 25s), 5K and 25K leaning back on the 100 and 1K stacks; rendered with the Roulette repo's
+  `Tools/make-chip-stack-hero.py` arrangement `arc`, masters and 2720 px original in `Reference/ChipDesign/StackHero/`). The press ZIP holds the eight English (UK) iPhone portrait exports from
   1.2026.11. JSON-LD `softwareVersion` tracks the publicly live App Store version, verified as 1.2026.14 (Onyx chip collection, winning bets beside Last Win; live 14 Dec) on 14 Dec 2026.
   The Customise rows (home and product page) show `video.customise-loop` instead of a still: a muted, looping
   18 s showreel inside the same landscape bezel (`customise-loop.mp4` 1600×736 H.264 for wide screens,
