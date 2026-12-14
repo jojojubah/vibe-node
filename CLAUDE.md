@@ -114,6 +114,13 @@ Typeface: Sora, self-hosted variable woff2 in `assets/fonts/sora/` with its OFL 
     icons) and the Debug app window from `screencapture -l <id>` (real shadow).
     Why: the user's display is a 16:9 Samsung 5K, so a plain screenshot never fits a MacBook screen; the old
     `mac-lessons.png` in `macbook-pro-m5.png` looked wrong because a small window sat on a grey box inside the screen.
+    Since 14 Dec 2026 the "Copy the code" row is live: `macbook-menu-glass-loop.mp4` (1194×732, ~5 s, H.264, poster
+    `macbook-menu-glass-loop-poster.jpg`) is laid over the picture's app window (`.llg-shot-live .llg-loop`, rect
+    203,174 1194×732 of 1600×1053), showing the Options glass menu opening and closing; the bezel, wallpaper and menu
+    bar stay the still picture's own. Played/paused by `initCustomiseLoops`; hidden for reduced motion (the still
+    shows). Recorded from the live app (theme set to Light in the app's own Settings, then back to Dark) with a
+    ScreenCaptureKit recorder of the app's windows, so the menu (a separate window) is included; window 1468×897 pt.
+    The recording's traffic lights are replaced by the picture's, and its corners are masked to the window radius.
     Window sizing: macOS blocks scripted resizing (no Accessibility), so it was done by dragging window edges with
     computer use (Window > Move & Resize > Top, then drag) to ~1440–1480 × 880 pt.
   - "Ask, and stay private" row `duo-open-liquid-ai.webp` (with a "Now on iPhone Duo" `.llg-callout` speech bubble above)

@@ -2777,6 +2777,29 @@ button {
   width: 100%;
 }
 
+/* The "Copy the code" MacBook: a looping recording of the app window (the Options glass menu opening and closing)
+   laid exactly over the window in the still picture, so the bezel, wallpaper and menu bar stay the picture's own.
+   Window rect in the 1600×1053 picture: 203,174 1194×732. */
+.llg-shot-live {
+  position: relative;
+}
+
+.llg-shot-live .llg-loop {
+  position: absolute;
+  left: 12.6875%;
+  top: 16.5242%;
+  width: 74.625%;
+  height: 69.5157%;
+  display: block;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .llg-shot-live .llg-loop {
+    display: none;
+  }
+}
+
 /* Closed and open Duo at the same scale: the open image is twice as wide. */
 .llg-shot-duo {
   display: grid;
