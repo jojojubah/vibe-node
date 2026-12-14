@@ -47,7 +47,7 @@ Typeface: Sora, self-hosted variable woff2 in `assets/fonts/sora/` with its OFL 
 - **Plain HTML/CSS/JS only.** No framework, no bundler, no npm. Keep it that way.
 - Absolute root paths for assets and pages: `/styles.css`, `/assets/...`, `/privacy/`.
 - **Cache-busting:** `styles.css` and `scripts.js` are linked with `?v=YYYYMMDD<letter>`
-  (currently `styles.css?v=20261206d`, `scripts.js?v=20260923d`). When you edit either file, bump the query string in **every**
+  (currently `styles.css?v=20261214b`, `scripts.js?v=20261214b` on every page). When you edit either file, bump the query string in **every**
   HTML file that references it, or returning visitors get stale CSS.
 - Each app has its own page (`/learn-liquid-glass/`, `/roulette-play/`, `/dotz-boxz/`) and the nav/footer link there. The home
   page keeps its showcase sections with ids `#learn-liquid-glass`, `#vroulette`, `#dotz-boxz`, `#contact` so old links still work.
@@ -74,7 +74,18 @@ Typeface: Sora, self-hosted variable woff2 in `assets/fonts/sora/` with its OFL 
   (Heritage release captures `table`, `win`, `theme`). Updated assets carry `?v=YYYYMMDD<letter>` (currently
   `20261203a`) on the home, product and press pages. The result composition uses a transparent Heritage chip stack
   behind the Apple device image. The press ZIP holds the eight English (UK) iPhone portrait exports from
-  1.2026.11. JSON-LD `softwareVersion` tracks the publicly live App Store version, verified as 1.2026.12 (larger rack chips, table and Profile polish; live 5 Dec) on 6 Dec 2026.
+  1.2026.11. JSON-LD `softwareVersion` tracks the publicly live App Store version, verified as 1.2026.14 (Onyx chip collection, winning bets beside Last Win; live 14 Dec) on 14 Dec 2026.
+  The Customise rows (home and product page) show `video.customise-loop` instead of a still: a muted, looping
+  18 s showreel inside the same landscape bezel (`customise-loop.mp4` 1600×736 H.264 for wide screens,
+  `customise-loop-960.mp4` for phones, `customise-loop-poster.jpg` = the last look with a full table, all
+  `?v=20261214b`). No spins (the user found them off-putting): chips fly onto the table while six non-green looks
+  change every ~3 s (Midnight Black/Rose Gold/Onyx, Velvet Red/Solid Gold/Heritage, Pearl White/Obsidian/Onyx, Royal
+  Blue/Sapphire/Heritage, Royal Purple/Amethyst/Onyx, Velvet Red/Crystal Glass/Heritage). Recorded in the simulator from
+  the released 1.2026.14 code with a DEBUG showreel mode on a fresh install; only live features may appear in it.
+  `initCustomiseLoops` plays it only on screen and keeps the poster for reduced motion. The row matches the other
+  feature rows (normal heading size, no extra swatches or counts: the user tried them and asked for them gone). The
+  wide Heritage spin film (`heritage-film.mp4`) that sat under this row on roulette-play was removed on 14 Dec 2026;
+  its assets and `initRouletteFilm` (which returns early with no player) are still in the repo.
   The product page shows an on-demand web export of the Heritage strip below the screenshot rows, with a generic phone
   bezel composited around the gameplay.
 - **Learn Liquid Glass** (App Store id `6768110722`, bundle `com.vibenode.learn-liquid-glass`). **Free since

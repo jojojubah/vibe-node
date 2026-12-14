@@ -682,6 +682,37 @@ const initCookieConsent = () => {
   }
 };
 
+// The Customise showreel loops like a GIF: it plays only while on screen, and stays on its poster frame for
+// visitors who ask for reduced motion.
+const initCustomiseLoops = () => {
+  const videos = document.querySelectorAll("video.customise-loop");
+  if (!videos.length) return;
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const visible = new Map();
+  const sync = (video) => {
+    if (reduceMotion.matches || visible.get(video) === false) video.pause();
+    else video.play().catch(() => {});
+  };
+  const observer = "IntersectionObserver" in window
+    ? new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          visible.set(entry.target, entry.isIntersecting);
+          sync(entry.target);
+        });
+      }, { threshold: 0.15 })
+    : null;
+
+  videos.forEach((video) => {
+    if (reduceMotion.matches) {
+      video.removeAttribute("autoplay");
+      video.pause();
+    }
+    if (observer) observer.observe(video);
+
+  });
+  reduceMotion.addEventListener("change", () => videos.forEach(sync));
+};
+
 const initRouletteFilm = () => {
   const player = document.querySelector(".roulette-film-player");
   if (!player) return;
@@ -726,4 +757,5 @@ initScrollGradientRims();
 initLiquidGlassCardRotators();
 initViewportAnimations();
 initCapabilityMarquee();
+initCustomiseLoops();
 initRouletteFilm();

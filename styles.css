@@ -2155,7 +2155,8 @@ button {
   container-type: inline-size;
 }
 
-.device-iphone-landscape .device-screen > img:not(.device-bezel) {
+.device-iphone-landscape .device-screen > img:not(.device-bezel),
+.device-iphone-landscape .device-screen > video {
   position: absolute;
   left: 2.2%;
   top: 5.102%;
