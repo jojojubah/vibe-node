@@ -182,3 +182,15 @@ Check mobile width too; the nav and hero behave differently under the mobile bre
 - `~/Documents/ChatGPT/Learn Liquid Glass/` — the iOS/macOS app this site markets.
   Finished App Store screenshots live in `App Store Screenshots/Final/` and
   `Mac App Store Screenshots/Final/`; its own `CLAUDE.md` covers the app itself.
+
+## Roulette Play fairness and promise (17 Dec 2026)
+- `/roulette-play/` has a **Fairness & Transparency** section (`#vroulette-fair`) before the closing App Store badge,
+  three FAQs (how results are decided, can bets/chip packs change the odds, offline) mirrored in the FAQPage JSON-LD,
+  an "Offline" row in At a glance, and the closing line "No ads. No tracking. No accounts. Just roulette."
+  (`.closing-pledge`). The home page's Roulette section has the same closing line, linking to `#vroulette-fair`.
+- Every claim was checked against the app code (1.2026.14): `RouletteGame.startSpin()` picks the result with
+  `Int.random(in:)` (SystemRandomNumberGenerator) over the wheel's 37/38 pockets before the animation; no ad, analytics
+  or networking code; PrivacyInfo.xcprivacy declares no tracking and no collected data; only chip packs and Game Center
+  need a connection. Don't claim certification, cryptographic security or independent testing unless that changes.
+- The user rejected pill badges under the hero title ("look vibe coded"); keep the promise as type, not pills.
+
