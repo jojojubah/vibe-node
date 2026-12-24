@@ -47,7 +47,7 @@ Typeface: Sora, self-hosted variable woff2 in `assets/fonts/sora/` with its OFL 
 - **Plain HTML/CSS/JS only.** No framework, no bundler, no npm. Keep it that way.
 - Absolute root paths for assets and pages: `/styles.css`, `/assets/...`, `/privacy/`.
 - **Cache-busting:** `styles.css` and `scripts.js` are linked with `?v=YYYYMMDD<letter>`
-  (currently `styles.css?v=20261214b`, `scripts.js?v=20261214b` on every page). When you edit either file, bump the query string in **every**
+  (currently `styles.css?v=20261224a`, `scripts.js?v=20261214f` on every page). When you edit either file, bump the query string in **every**
   HTML file that references it, or returning visitors get stale CSS.
 - Each app has its own page (`/learn-liquid-glass/`, `/roulette-play/`, `/dotz-boxz/`) and the nav/footer link there. The home
   page keeps its showcase sections with ids `#learn-liquid-glass`, `#vroulette`, `#dotz-boxz`, `#contact` so old links still work.
@@ -154,6 +154,10 @@ Typeface: Sora, self-hosted variable woff2 in `assets/fonts/sora/` with its OFL 
   `iPhone Duo App Store Screenshots/`; the press kit has no Learn Liquid Glass screenshot ZIP yet.
 - New page → also add it to `sitemap.xml`.
 - Contact is `contact@vibenode.co.uk` everywhere.
+
+## Roulette Play Google Play launch draft (21 Dec 2026)
+
+The Android edition (`com.juba.vroulette`, 1.2026.7 / code 9, Android 8+) is live on Google Play as of 24 Dec 2026. Its UK listing shows PEGI 18 with Simulated gambling and In-game purchases. The site displays the red PEGI 18 sign from PEGI's own site (`assets/badges/pegi-18.png`) above those content descriptors. The site adds Google Play badges on the home and Roulette pages, an Android SoftwareApplication node, and Android references in press, privacy, terms, support, legal and `llms.txt`. The existing screenshots and showreel are from iPhone; the product page labels them. The Play Console country removals were saved but intentionally not submitted during production review; check their current status before changing them.
 
 ## scripts.js
 
