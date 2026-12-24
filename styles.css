@@ -971,6 +971,12 @@ button {
   line-height: 1.5;
 }
 
+@media (max-width: 620px) {
+  .roulette-age-rating img {
+    width: 46px;
+  }
+}
+
 .service-panel-media {
   margin: -2px -2px 16px;
   border-radius: 14px;
