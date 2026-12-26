@@ -2151,16 +2151,7 @@ button {
   border-top: 1px solid rgba(255, 255, 255, 0.14);
 }
 
-/* Dotz & Boxz: the same compact section in the game's bubblegum pink. */
-.app-feature-dotz {
-  --accent-soft: #ff9fd0;
-  gap: 60px;
-  margin-top: 30px;
-  padding-top: 72px;
-  border-top: 1px solid rgba(255, 255, 255, 0.14);
-}
-
-/* App icon above each product name (Learn Liquid Glass, Roulette Play, Dotz & Boxz). */
+/* App icon above each product name (Learn Liquid Glass and Roulette Play). */
 .app-feature-icon {
   width: 96px;
   height: 96px;
@@ -2320,8 +2311,7 @@ button {
 }
 
 @media (max-width: 880px) {
-  .app-feature-vroulette,
-  .app-feature-dotz {
+  .app-feature-vroulette {
     gap: 44px;
     margin-top: 18px;
     padding-top: 52px;
@@ -2378,12 +2368,7 @@ button {
   --accent-soft: #f4d37b;
 }
 
-.app-page-dotz {
-  --accent-soft: #ff9fd0;
-}
-
-.app-page .app-feature-vroulette,
-.app-page .app-feature-dotz {
+.app-page .app-feature-vroulette {
   margin-top: 0;
   padding-top: 26px;
   border-top: 0;
@@ -2666,10 +2651,6 @@ button {
 
 .press-app-vroulette {
   --accent-soft: #f4d37b;
-}
-
-.press-app-dotz {
-  --accent-soft: #ff9fd0;
 }
 
 .press-app-head {
